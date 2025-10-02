@@ -1,0 +1,31 @@
+name: Firewatch
+description: A Flutter application for tracking California wildfires using ArcGIS maps
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # ArcGIS Maps SDK for Flutter - correct package name
+  arcgis_maps: ^200.5.0
+  
+  # HTTP client for API calls
+  http: ^1.1.0
+  
+  # Material Design icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # TODO: Add your image assets here of fire icons, etc. 
+  # assets:
+  #   - images/
