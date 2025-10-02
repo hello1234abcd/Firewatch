@@ -1,6 +1,18 @@
-# flutter_application_1
+# Firewatch
 
-A new Flutter project.
+A California wildfire tracking software.
+
+TODO:
+Add comments throughout the code for clarity
+Add error handling for network requests
+Add loading indicators while fetching data
+Improve UI/UX design
+Add additional features like filtering fires by status, date, etc.
+Add loading screen while map and data are loading
+Add home screen with app info
+Add icons and images to assets
+Confirm app works on iOS and Android devices
+Add legend for map symbols
 
 ## Getting Started
 
